@@ -1,0 +1,7 @@
+node_modules
+.env
+.DS_Store
+dist
+apps/server/uploads/*
+!apps/server/uploads/.gitkeep
+apps/server/data/vector-store.json

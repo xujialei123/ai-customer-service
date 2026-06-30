@@ -1,0 +1,1 @@
+{"root":["./src/main.ts","./src/api/client.ts","./src/app.vue","./src/components/adminlogin.vue","./src/components/chatwindow.vue","./src/components/knowledgedetail.vue","./src/components/knowledgelist.vue","./src/components/knowledgeupload.vue","./src/components/servicedesk.vue","./src/components/settingspanel.vue","./src/components/webchatwidget.vue"],"version":"5.9.3"}
